@@ -67,7 +67,7 @@ Step 5: Finishing the Drawing
 
 <img width="651" height="512" alt="Screenshot 2026-12-01 202959" src="https://github.com/user-attachments/assets/08707ba7-a624-430a-bc3f-e960f3ea77fe" />
 
-<img width="651" height="512" alt="Screenshot 2026-12-01 202959" src="https://github.com/user-attachments/assets/64b35108-e1e8-4269-958a-b321b3be7ac0" />
+<img width="997" height="717" alt="Screenshot 2026-12-01 190259" src="https://github.com/user-attachments/assets/8d0562b9-3f5b-4e02-a586-2aa975acc45e" />
 
 
 ## RESULT:
